@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adapter/Adapter.csproj" />
+  <Project Path="Protorype/Protorype.csproj" />
+</Solution>
